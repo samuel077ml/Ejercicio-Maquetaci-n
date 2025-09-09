@@ -1,0 +1,65 @@
+.Ejercicio {
+  width: 500px;
+  height: 90%;
+  background-color: rgb(95, 255, 180);
+  border-radius: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: space-between;
+  margin-left: 417px;
+}
+
+.Tarea {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hijo {
+  background-color: rgb(100, 179, 172);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Poner las letras en la mitad*/
+  font-size: x-large; /*Tamano de la letra*/
+}
+
+.A {
+  width: 90%;
+  height: 150px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.B {
+  width: 27%;
+  height: 200px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+.C {
+  width: 27%;
+  height: 200px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+.D {
+  width: 27%;
+  height: 200px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+.E {
+  width: 90%;
+  height: 150px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 20px;
+}
